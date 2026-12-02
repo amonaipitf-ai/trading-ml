@@ -2,7 +2,8 @@
  "XAUUSD": {
   "created_utc": "2026-12-01T10:10:48+00:00",
   "sent": [
-   "sell"
+   "sell",
+   "buy"
   ]
  },
  "USOIL": {
@@ -13,6 +14,8 @@
  },
  "DXY": {
   "created_utc": "2026-12-01T10:10:48+00:00",
-  "sent": []
+  "sent": [
+   "sell"
+  ]
  }
 }
