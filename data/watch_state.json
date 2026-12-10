@@ -1,21 +1,15 @@
 {
  "XAUUSD": {
-  "created_utc": "2026-12-09T06:07:29+00:00",
-  "sent": [
-   "sell",
-   "buy"
-  ]
+  "created_utc": "2026-12-10T09:57:09+00:00",
+  "sent": []
  },
  "USOIL": {
-  "created_utc": "2026-12-09T06:07:29+00:00",
-  "sent": [
-   "sell"
-  ]
+  "created_utc": "2026-12-10T09:57:09+00:00",
+  "sent": []
  },
  "DXY": {
-  "created_utc": "2026-12-09T06:07:29+00:00",
+  "created_utc": "2026-12-10T09:57:09+00:00",
   "sent": [
-   "buy",
    "sell"
   ]
  }
