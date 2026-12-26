@@ -307,3 +307,5 @@ plan_created_utc,bar_date,asset,side,outcome,r,entry_time_utc
 2026-12-24T01:52:50+00:00,2026-12-23,USOIL,sell,no_entry,0.0,
 2026-12-24T01:52:50+00:00,2026-12-23,DXY,buy,no_entry,0.0,
 2026-12-24T01:52:50+00:00,2026-12-23,DXY,sell,no_entry,0.0,
+2026-12-25T01:46:23+00:00,2026-12-24,XAUUSD,buy,no_entry,0.0,
+2026-12-25T01:46:23+00:00,2026-12-24,XAUUSD,sell,no_entry,0.0,
